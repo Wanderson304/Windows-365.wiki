@@ -11,6 +11,8 @@
 [How to get started with Windows 365](https://www.youtube.com/watch?v=0ooj8hRfnbw) <br>
 [Windows 365 Deep Dive](https://www.youtube.com/watch?v=EHV9Z4it-c8) <br>
 
+**Outros**
+
 
 
 
