@@ -11,6 +11,7 @@
 [Windows 365 admin setup and management tutorial for Cloud PCs](https://www.youtube.com/watch?v=elLNBGEw_T4) <br>
 [How to get started with Windows 365](https://www.youtube.com/watch?v=0ooj8hRfnbw) <br>
 [Windows 365 Deep Dive](https://www.youtube.com/watch?v=EHV9Z4it-c8) <br>
+[Curso completo Windows 365](https://www.udemy.com/course/curso-completo-windows-365/?srsltid=AfmBOoo3ARlbfiZDgIqeXWKA2JqrB5eXFSa0BFN1FOVZpqgGxmx-A93g&couponCode=ST13MT80425G3) <br>
 
 **Outros**
 
