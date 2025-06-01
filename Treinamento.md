@@ -6,8 +6,8 @@
 [Doc Windows 365 Business](https://docs.microsoft.com/en-us/windows-365/business/get-started-windows-365-business) <br> 
 [Doc Windows 365 Enterprise](https://docs.microsoft.com/en-us/windows-365/enterprise/overview) <br> 
 
-[Windows 365: Microsoft apresenta novo sistema operacional em nuvem](https://www.youtube.com/watch?v=TM2qMB5Qe8M&t=58s) <br>
-[Windows 365 Cloud PC, o computador na nuvem da Microsoft](https://www.youtube.com/watch?v=bQvDp_ZKmfk) <br>
+[Windows 365: Microsoft apresenta novo sistema operacional em nuvem](https://www.youtube.com/watch?v=TM2qMB5Qe8M&t=58s) - OK <br>
+[Windows 365 Cloud PC, o computador na nuvem da Microsoft](https://www.youtube.com/watch?v=bQvDp_ZKmfk) - ... <br>
 [Windows 365 Enterprise and Intune Management](https://www.udemy.com/course/windows-365-enterprise-and-intune-management/?couponCode=ST14MT150425G3) <br>
 [Windows 365 admin setup and management tutorial for Cloud PCs](https://www.youtube.com/watch?v=elLNBGEw_T4) <br>
 [How to get started with Windows 365](https://www.youtube.com/watch?v=0ooj8hRfnbw) <br>
