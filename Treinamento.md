@@ -2,6 +2,7 @@
 
 [Doc Windows 365 Geral](https://docs.microsoft.com/en-us/windows-365/) <br>
 [Doc Técnica](https://docs.microsoft.com/en-us/windows-365/overview) <br>
+[Doc Planos e Preços](https://www.microsoft.com/pt-br/windows-365/enterprise/all-pricing) <br>
 
 [Doc Windows 365 Business](https://docs.microsoft.com/en-us/windows-365/business/get-started-windows-365-business) <br> 
 [Doc Windows 365 Enterprise](https://docs.microsoft.com/en-us/windows-365/enterprise/overview) <br> 
